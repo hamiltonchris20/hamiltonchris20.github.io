@@ -404,8 +404,9 @@ main a:not(.nav-link):not(.site-title):focus-visible,
   margin-bottom: 0.5rem;
 }
 
-.research-highlight.extra-break {
-  margin-top: 1.8rem;
+.research-highlight.extra-break,
+main .prose-tight > .research-highlight.extra-break {
+  margin-top: 1.8rem;  /* the second selector outranks Tailwind's space-y-0, which otherwise zeroes this gap */
 }
 
 .research-highlight h3 {

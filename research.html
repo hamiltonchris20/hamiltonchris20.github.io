@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Research on galactic dynamics, kinetic theory, compact objects, and wide binaries — Chris Hamilton." />
+  <meta name="description" content="Research on galactic disks, black hole mergers, wide binary stars and kinetic theory — Chris Hamilton." />
   <title>Research — Chris Hamilton</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -45,14 +45,16 @@
       <h1 class="page-title mb-2 deco-heading">Research</h1>
       <h2 class="section-title mb-2">Overview</h2>
       <p class="text-black max-w-3xl">
-        I am a <strong>dynamicist</strong> working to understand and predict the evolution of astrophysical systems. My current focus is on <strong>galactic disks</strong>: building much stronger connections between fundamental theory, numerical simulations, and the extraordinary data now provided by surveys like
-        <a href="https://www.cosmos.esa.int/web/gaia" target="_blank" rel="noopener">Gaia</a>,
-        <a href="https://www.sdss.org/" target="_blank" rel="noopener">SDSS</a>, and
-        <a href="https://webb.nasa.gov/" target="_blank" rel="noopener">JWST</a>.
-        I am also working on projects related to <strong>compact objects</strong> in star clusters, ultra-wide <strong>stellar binaries</strong> in the Galaxy, architectures of <strong>planetary systems</strong>, and beyond. Much of this work relies on Hamiltonian mechanics, kinetic theory, and nonequilibrium statistical mechanics, as well as tailored numerical simulations.
+        I am a <strong>dynamicist</strong>, which means that I study how gravity shapes the motions of stars, gas and dark matter, and how those motions change over billions of years. Most of my current work is on <strong>galactic disks</strong> like our own Milky Way. The
+        <a href="https://www.cosmos.esa.int/web/gaia" target="_blank" rel="noopener">Gaia</a>
+        satellite has measured the positions and motions of more than a billion stars in our Galaxy, and the
+        <a href="https://www.sdss.org/" target="_blank" rel="noopener">SDSS</a>
+        surveys have measured the velocities and chemical makeup of hundreds of thousands more. With
+        <a href="https://webb.nasa.gov/" target="_blank" rel="noopener">JWST</a>
+        we can now also see how other galaxies looked when the Universe was young. These observations give us an extraordinarily detailed picture of galaxies as they are; the goal of my group is to build theories that explain how they got that way.
       </p>
       <p class="text-black mt-2 max-w-3xl">
-        Below you can find descriptions of some of the projects I've been involved in.
+        I also work on <strong>black holes</strong> and other compact objects in star clusters, on very wide <strong>binary stars</strong> in the Galaxy and on <strong>planetary systems</strong>. Much of this work uses Hamiltonian mechanics and <em>kinetic theory</em> (the statistical physics of systems with enormous numbers of particles), together with computer simulations designed for each problem. Below I describe some of the projects that my group and I have worked on.
       </p>
     </section>
 
@@ -62,7 +64,7 @@
 
         <div class="text-black leading-snug prose-tight space-y-0 mb-2">
           <p>
-            Disk galaxies are the setting for many of the deepest puzzles in modern astrophysics. They are complex machines consisting of stars, gas, and dark matter, but many of their detailed properties remain mysterious. In particular, when the billions of stars in a galactic disk act together, they can drive complex, collective gravitational dynamics—bar formation, spiral structure, warps, orbital heating, and migration—that would never be guessed from the motion of a single star. This behavior, in turn, drives the transport of gas and stars across the disk, determining the rate at which the supermassive black hole is fed; it helps shape the chemical makeup of the galaxy, dictating where the next generation of stars and planets are born and what their traits will be. It is these collective gravitational dynamics that we are trying to understand.
+            Disk galaxies like the Milky Way are made of stars, gas and dark matter. When billions of stars move together under their own gravity they can produce large patterns (bars, spiral arms, warps and ripples) that you would never guess from the motion of a single star. These patterns move stars and gas around the disk, and so they affect how quickly gas reaches the central black hole and where the next generations of stars and planets are born. My group is trying to understand these collective effects of gravity and to use them to reconstruct the history of our Galaxy.
           </p>
         </div>
 
@@ -70,64 +72,104 @@
           <div class="grid md:grid-cols-2 gap-5 md:gap-6 items-start">
             <figure class="research-figure order-2 md:order-2 md:mt-3">
               <img src="images/galactokinetics-wavelength.png" alt="Wavelength regimes in Galactokinetics" width="1058" height="792" loading="lazy" />
-              <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Galactokinetics: categorizing fluctuations by wavelength (Hamilton, Modak &amp; Tremaine 2026)</figcaption>
+              <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Fluctuations in a galactic disk, sorted by wavelength as in Galactokinetics (Hamilton, Modak &amp; Tremaine 2026)</figcaption>
             </figure>
             <div class="order-1 md:order-1 prose-tight space-y-0">
               <div class="research-highlight">
                 <h3>Galactokinetics</h3>
                 <p>
-                  The analytic foundations of disk dynamics were laid down decades ago, but the resulting theory was complicated and could rarely be used to calculate anything. Technically, we are dealing with kinetic theory in angle&ndash;action variables, and the intricate mathematical formalism can render even idealized problems rather intractable. In the meantime, simulators and observers of disk galaxies raced ahead, unveiling beautiful and complex behavior that theoreticians have been unable to explain. Our Galactokinetics series aims to close this gap.
+                  The mathematical theory of disk galaxies was laid down decades ago, but it is so complicated that it can rarely be used to calculate anything. In the meantime, people who simulate and observe disk galaxies have uncovered beautiful and complex behavior that theorists have been unable to explain. Our <em>Galactokinetics</em> series aims to close that gap.
                 </p>
                 <p>
-                  In
+                  Each star in a disk moves on a nearly circular path around the center of the galaxy, plus a small oscillation around that path called an <em>epicycle</em>. In
                   <a href="https://arxiv.org/abs/2408.03366" target="_blank" rel="noopener">Hamilton, Modak &amp; Tremaine (2026)</a>
-                  we approached the kinetic theory anew, splitting gravitational potential fluctuations into asymptotic wavelength regimes relative to stars' guiding radii and epicyclic amplitudes, analogous to plasma gyrokinetics. This simplifies the kinetic theory dramatically in long- and short-wavelength asymptotic regimes, and these two limits join smoothly at intermediate wavelengths. In
+                  we rebuilt the theory around a simple idea. A disturbance in the disk affects a star very differently depending on whether the wavelength of the disturbance is much longer or much shorter than the size of the star's epicycle. In each of these two limits the mathematics becomes much simpler, and the two limits join smoothly at intermediate wavelengths. (Plasma physicists use a similar idea, which they call gyrokinetics.) In
                   <a href="https://arxiv.org/abs/2507.16950" target="_blank" rel="noopener">Hamilton, Modak &amp; Tremaine (2025)</a>
-                  we extended the formalism to include the self-consistent gravitational potential of the perturbed disk. This allowed us to unify many classic linear studies of spiral structure (Lindblad-Kalnajs, Julian-Toomre, Lin-Shu-Kalnajs, Sellwood-Carlberg) under a single theoretical framework. In
+                  we added the gravity of the disturbance itself, which allowed us to bring many classic theories of spiral arms together into a single framework. In
                   <a href="https://arxiv.org/abs/2602.06182" target="_blank" rel="noopener">Hamilton, Mummery &amp; Bland-Hawthorn (2026)</a>
-                  we showed how this formalism renders tractable the problem of the &lsquo;radial velocity wave&rsquo; in the Galactic disk and explains the phase shift in this wave between hot and cold stellar populations.
+                  we used the same approach to explain the &lsquo;radial velocity wave&rsquo;, a wave-like pattern in the inward and outward motions of stars across the Galactic disk. We showed why the wave sits in a different place for stars with small random motions than for stars with large ones.
                 </p>
               </div>
             </div>
-          </div>
-
-          <div class="research-highlight extra-break">
-            <h3>Bars</h3>
-            <p>
-              Galactic bars spin down because of resonant interactions between the bar&rsquo;s rotation and the orbits of dark matter particles. The classic theories of this delicate bar-halo friction process routinely ignored the fact that dark matter particles do not simply orbit in a smooth potential, but also experience random &lsquo;diffusive&rsquo; kicks from other passing dark matter clumps, gas clouds, etc. In
-              <a href="https://arxiv.org/abs/2208.03855" target="_blank" rel="noopener">Hamilton et al. (2023)</a>
-              we quantified the impact of this diffusion on bar-halo friction. The results are important not only for real galaxies but also for analyzing cosmological simulations which purport to simulate &lsquo;collisionless&rsquo; dynamics. This paper was heavily inspired by classic papers in plasma physics, and has subsequently been used by plasma fusion theorists in studies of alpha particle transport.
-            </p>
           </div>
 
           <div class="grid md:grid-cols-2 gap-5 md:gap-6 items-start">
             <figure class="research-figure order-2 md:order-2">
               <img src="images/ism-transport.png" alt="ISM-driven radial heating and migration" width="785" height="659" loading="lazy" />
-              <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">ISM-driven orbital heating and migration in TIGRESS-NCR simulations (Modak, Hamilton, Ostriker &amp; Tremaine 2026)</figcaption>
+              <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Heating and migration of stars by the interstellar medium in the TIGRESS-NCR simulations (Modak, Hamilton, Ostriker &amp; Tremaine 2026)</figcaption>
             </figure>
             <div class="order-1 md:order-1 prose-tight space-y-0">
               <div class="research-highlight">
-                <h3>ISM-driven transport</h3>
+                <h3>How the orbits of stars are stirred</h3>
                 <p>
-                  The 75-year-old paradigm of Spitzer &amp; Schwarzschild (1951) posited the way in which stars&rsquo; orbits are heated by interactions with localized compact gas clouds. In
+                  Over billions of years the orbits of stars in the Milky Way's disk are slowly stirred. Stars drift inward or outward, which is called <em>radial migration</em>, and their random inward and outward motions grow, which is called <em>radial heating</em>. For 75 years the standard picture, due to Spitzer &amp; Schwarzschild (1951), was that stars are heated by close passes of massive clouds of gas. In
                   <a href="https://arxiv.org/abs/2605.21579" target="_blank" rel="noopener">Modak, Hamilton, Ostriker &amp; Tremaine (2026)</a>
-                  we integrated test particles through realistic, time-dependent TIGRESS-NCR magnetohydrodynamic simulations of the interstellar medium (ISM), finding radial heating, radial migration, and vertical heating behavior in complete contrast with the classic picture. We were able to understand all the scalings using the Galactokinetic formalism described above.
-                  In short, the ISM may produce as much as half of all orbital transport in Milky Way-like disk galaxies, and theoretical and numerical calculations that do not include a sufficiently realistic ISM may need to be revised.
+                  we tested this picture directly. We followed the orbits of test stars through realistic simulations of the <em>interstellar medium</em> (the gas between the stars) and found that the gas heats stars much less, but moves them inward and outward much more, than we would expect from the classic picture. We were able to explain all of these results using Galactokinetics.
+                </p>
+                <p>
+                  There is a strong clue in the Milky Way itself. The Milky Way's old stars have migrated by up to several kiloparsecs (a kiloparsec is about 3,000 light years), yet they have gained surprisingly little random motion. In
+                  <a href="https://arxiv.org/abs/2411.08944" target="_blank" rel="noopener">Hamilton, Modak &amp; Tremaine (2024)</a>
+                  we argued that this combination of a lot of migration with little heating places very strong constraints on how the disk was stirred. In
+                  <a href="https://arxiv.org/abs/2412.13275" target="_blank" rel="noopener">Hamilton (2024)</a>
+                  I argued that the same observation limits how much of the heating could come from &lsquo;fuzzy&rsquo; dark matter, a proposed form of dark matter made of extremely light particles.
                 </p>
               </div>
             </div>
           </div>
 
+          <div class="research-highlight">
+            <p>
+              In
+              <a href="https://arxiv.org/abs/2612.23376" target="_blank" rel="noopener">Hamilton, Modak &amp; Winter-Granic (2026)</a>
+              we brought these ideas together into a general theory of radial heating and migration. We sorted the disturbances that can stir a disk into three regimes according to how long each disturbance lasts. We then applied the theory to clumps of dark matter, to the interstellar medium and to short-lived spiral arms, and in each case we tested our predictions against computer simulations. We concluded that short-lived spiral arms, with some help from the interstellar medium, most likely did most of the stirring in the Milky Way. Clumps of dark matter are strongly disfavored because they would heat the disk far too much for the amount of migration that they cause.
+            </p>
+            <p>
+              In
+              <a href="https://arxiv.org/abs/2611.40401" target="_blank" rel="noopener">Winter-Granic et al. (2026)</a>,
+              led by graduate student Mila Winter-Granic, we developed a fast way to include the gravitational tugs of the interstellar medium when calculating the orbits of stars, at a small fraction of the cost of simulating the gas itself. We found that it matters how long the fluctuations in the gas last. Realistic, longer-lived fluctuations blur fine structure in the disk less than the purely random kicks that are usually assumed.
+            </p>
+          </div>
+
+          <div class="research-highlight extra-break">
+            <h3>Bars</h3>
+            <p>
+              Many disk galaxies, including the Milky Way, have a <em>bar</em> (an elongated, rotating concentration of stars across the center). A bar slows down over time because it loses angular momentum to the halo of dark matter that surrounds the galaxy. The bar does so through <em>resonances</em>, orbits on which a dark matter particle moves in step with the rotating bar. Classic theories of this friction assumed that dark matter particles orbit in a perfectly smooth halo, whereas in reality they also receive small random kicks from passing clumps of dark matter and gas. In
+              <a href="https://arxiv.org/abs/2208.03855" target="_blank" rel="noopener">Hamilton et al. (2023)</a>
+              we worked out how these kicks change the friction on the bar. We borrowed the mathematics from classic papers in plasma physics, and plasma theorists have since used our results to study the transport of alpha particles (helium nuclei) in fusion plasmas.
+            </p>
+            <p>
+              Bars also form surprisingly early. Astronomers using JWST and ALMA have found large, massive bars in galaxies that we see as they were when the Universe was less than two billion years old, and these galaxies were mostly made of gas. In
+              <a href="https://arxiv.org/abs/2609.03275" target="_blank" rel="noopener">Bland-Hawthorn et al. (2026)</a>
+              we used computer simulations to show that such bars can form in less than a billion years, as long as the disk dominates the mass of the galaxy and the bar is mostly gas when it forms. Graduate student Mila Winter-Granic is now studying how bars form and evolve for her thesis.
+            </p>
+          </div>
+
           <div class="research-highlight extra-break">
             <h3>Star-gas interactions</h3>
             <p>
-              Galaxies consist of both stars and gas, yet most studies do not dynamically couple the two. In particular we lack a quantitative theory of the formation and properties of galactic bars and spiral arms in gas-rich environments with which to interpret modern
+              Galaxies contain both stars and gas, yet most studies do not couple the two. In particular we lack a quantitative theory of how bars and spiral arms form in gas-rich galaxies, which we need in order to interpret modern
               <a href="https://webb.nasa.gov/" target="_blank" rel="noopener">JWST</a>
               and
               <a href="https://www.almaobservatory.org/" target="_blank" rel="noopener">ALMA</a>
-              data. In
+              observations. In
               <a href="https://arxiv.org/abs/2607.19540" target="_blank" rel="noopener">Hegade &amp; Hamilton (2026)</a>
-              we took a first step by solving the linear swing-amplification equations for a coupled star-gas shearing sheet, treating the stars as collisionless. We find that swinging waves can be temporarily amplified by factors of 10&ndash;100 or more, that this amplification is tightly correlated with the system&rsquo;s distance from the axisymmetric stability boundary, and that effective two-fluid models used to study this problem in the past may be highly misleading.
+              we took a first step. The differential rotation of a disk swings spiral waves around, and as a wave swings it can grow temporarily (a process called <em>swing amplification</em>). We calculated this growth for a disk made of both stars and gas, and found that the waves can grow by a factor of 10 to 100 or more. The amount of growth is closely tied to how close the disk is to being unstable. We also found that a popular shortcut, which treats the stars as a second fluid, can be badly misleading.
+            </p>
+          </div>
+
+          <div class="research-highlight extra-break">
+            <h3>Ripples in the Galactic disk</h3>
+            <p>
+              Thanks to Gaia we now know that the Milky Way's disk is still ringing from past disturbances. The best-known example is the <em>Gaia snail</em>, a spiral pattern that appears when we plot the heights of stars above the disk against their vertical velocities. A spiral of this kind forms because stars on different orbits bob up and down at different rates, so that an initial disturbance gets wound up over time. In principle we can use the tightness of the winding to work out when the disturbance happened. In
+              <a href="https://arxiv.org/abs/2603.23588" target="_blank" rel="noopener">Tavangar et al. (2026)</a>
+              we found that in simulations in which the stars feel each other's gravity the spirals wind up more slowly than we would expect if each star moved independently. Winding times measured in the Milky Way should therefore be treated as lower limits.
+            </p>
+            <p>
+              In
+              <a href="https://arxiv.org/abs/2506.16512" target="_blank" rel="noopener">Chiba et al. (2025)</a>
+              we asked whether the snail could be an <em>echo</em>, a response that appears only after the disk has been disturbed twice. Echoes of this kind are well known in plasma physics. The project grew out of Jupiter Ding's senior thesis. We concluded that the snail itself is unlikely to be a pure echo, but we expect echoes to be common in disk galaxies. In
+              <a href="https://arxiv.org/abs/2503.20869" target="_blank" rel="noopener">Chiba, Frankel &amp; Hamilton (2025)</a>
+              we studied a second snail with two arms, which appears in Gaia data for the inner disk. We showed that it can form naturally near a <em>vertical resonance</em> (an orbit on which a star bobs up and down in step with a rotating bar or spiral arm), without the unrealistically brief disturbance that earlier studies had thought necessary.
             </p>
           </div>
         </div>
@@ -136,55 +178,55 @@
 
     <section id="mergers" class="deco-section py-5 md:py-7 border-b border-rule/10 bg-surface/30">
       <div class="page-content">
-        <h2 class="section-title mb-2">2. Dynamics of compact objects and gravitational wave sources</h2>
+        <h2 class="section-title mb-2">2. Merging black holes and gravitational waves</h2>
 
         <div class="grid md:grid-cols-2 gap-5 md:gap-6 items-start mb-2">
           <figure class="research-figure order-2 md:order-2">
             <img src="images/compact-mergers.png" alt="Binary evolution in a galactic nucleus" width="1200" height="660" loading="lazy" />
-            <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Synergy between tidal fields and stellar flybys in galactic nuclei (Winter-Granic et al. 2024)</figcaption>
+            <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Evolution of a binary in a galactic nucleus under tides and stellar flybys (Winter-Granic et al. 2024)</figcaption>
           </figure>
           <div class="order-1 md:order-1 prose-tight space-y-0 text-black leading-snug justify-copy">
             <p>
               The
               <a href="https://www.ligo.caltech.edu/" target="_blank" rel="noopener">LIGO</a>/<a href="https://www.virgo-gw.eu/" target="_blank" rel="noopener">Virgo</a>
-              data suggests that a significant fraction of binary black-hole mergers are <em>dynamical</em>, that is, they occur when black hole binaries are driven to very high eccentricity due to interactions with their environment. In graduate work I developed a secular theory for binaries in general axisymmetric potentials
-              (<a href="https://arxiv.org/abs/1902.01344" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2019a)</a>;
-              <a href="https://arxiv.org/abs/1902.01345" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2019b)</a>;
-              <a href="https://arxiv.org/abs/2011.14947" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2021)</a>;
-              <a href="https://arxiv.org/abs/2306.03703" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2024)</a>).
-              The key insight is that embedding a binary in any such potential creates an effective three-body problem: the host potential exerts a tidal torque that can reshape the binary eccentricity. Lidov&ndash;Kozai dynamics, Oort-cloud tides, and cluster torques are unified limits of the same mechanism.
+              detectors have recorded gravitational waves from many merging pairs of black holes. A significant fraction of these mergers are probably <em>dynamical</em>. In a dynamical merger the surroundings of a black hole binary stretch its orbit into a very long, thin ellipse (an orbit of very high <em>eccentricity</em>) until the two black holes pass close enough to merge. In my PhD work with Roman Rafikov I developed a theory of how the orbit of a binary changes slowly when the binary moves through a star cluster or a galaxy
+              (<a href="https://arxiv.org/abs/1902.01344" target="_blank" rel="noopener">Hamilton &amp; Rafikov 2019a</a>;
+              <a href="https://arxiv.org/abs/1902.01345" target="_blank" rel="noopener">2019b</a>;
+              <a href="https://arxiv.org/abs/2011.14947" target="_blank" rel="noopener">2021</a>;
+              <a href="https://arxiv.org/abs/2306.03703" target="_blank" rel="noopener">2024</a>).
+              The key idea is that the cluster or galaxy pulls slightly differently on the two members of the binary, and the resulting tidal torque can reshape the binary's orbit. Seen this way, several effects that were once studied separately turn out to be versions of the same mechanism. Examples include the Lidov&ndash;Kozai effect (the slow reshaping of a binary's orbit by a distant third star), the Galactic tide on comets in the Oort cloud and the tides of star clusters.
             </p>
           </div>
         </div>
 
         <div class="prose-tight space-y-0 text-black leading-snug">
           <div class="research-highlight">
-            <h3>Cluster tides &amp; eccentricity-driven mergers</h3>
+            <h3>Cluster tides and black hole mergers</h3>
             <p>
-              Tidal fields in globular and nuclear star clusters can periodically drive binary eccentricities to very high values, opening a new gravitational-wave merger channel
-              (<a href="https://arxiv.org/abs/1907.00994" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2019)</a>;
-              <a href="https://arxiv.org/abs/2207.02069" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2022)</a>).
-              This PhD work is summarized in the thesis
+              We showed that the tides of globular clusters and nuclear star clusters can repeatedly drive the eccentricities of binaries to very high values, which opens a new route for black holes to merge
+              (<a href="https://arxiv.org/abs/1907.00994" target="_blank" rel="noopener">Hamilton &amp; Rafikov 2019</a>;
+              <a href="https://arxiv.org/abs/2207.02069" target="_blank" rel="noopener">2022</a>).
+              My PhD thesis,
               <a href="https://www.repository.cam.ac.uk/items/68d29005-1efa-4fb7-8d7f-5938182685e8" target="_blank" rel="noopener"><em>Secular Dynamics of Binaries in Stellar Clusters</em></a>
-              (Cambridge, 2021).
+              (Cambridge, 2021), summarizes this work.
             </p>
           </div>
           <div class="research-highlight extra-break">
-            <h3>Synergy in galactic nuclei</h3>
+            <h3>Tides and flybys together</h3>
             <p>
-              Neither cluster tides nor stellar flybys alone account for observed merger rates. In
+              Neither cluster tides nor the flybys of passing stars can on their own account for the observed merger rates. In
               <a href="https://arxiv.org/abs/2312.17319" target="_blank" rel="noopener">Winter-Granic et al. (2024)</a>
-              we showed that their combined effect greatly enhances mergers in galactic nuclei&mdash;a channel invisible when either process is modeled in isolation.
+              we showed that the two effects working together greatly increase the number of mergers in galactic nuclei (the dense centers of galaxies), an effect that we would miss if we modeled either process on its own.
             </p>
           </div>
           <div class="research-highlight extra-break">
-            <h3>Nonadiabatic phase space jumps in hierarchical triples</h3>
+            <h3>Sudden jumps in triple systems</h3>
             <p>
-              All (semi-)analytic theories of hierarchical triple dynamics are based on the (near-)conservation of certain adiabatic invariants related to the binary&rsquo;s angular momentum and energy. In
+              Many binaries have a distant third companion. Theories of these <em>hierarchical triples</em> rely on certain quantities, called adiabatic invariants, that stay nearly constant as the orbits slowly change. In
               <a href="https://arxiv.org/abs/2306.03703" target="_blank" rel="noopener">Hamilton &amp; Rafikov (2024)</a>
               and
               <a href="https://arxiv.org/abs/2606.19456" target="_blank" rel="noopener">Klein &amp; Hamilton (2026)</a>
-              we showed that these &lsquo;invariants&rsquo; can be completely broken and that binaries can explore much more of phase space than previously assumed. This has significant implications for the merger rate of binary black holes, the formation rate of hot Jupiters, and so on, the details of which are still being worked out.
+              we showed that these quantities can jump suddenly, so that binaries explore far more possible orbits than was previously assumed. In the second paper we found that effects such as general relativity and tides, which were thought only to suppress extreme eccentricities, often do the opposite and trigger them. These results matter for the merger rate of black holes and for the formation of hot Jupiters (giant planets on very tight orbits), and we are still working out the details.
             </p>
           </div>
         </div>
@@ -193,16 +235,16 @@
 
     <section id="binaries" class="deco-section py-5 md:py-7 border-b border-rule/10">
       <div class="page-content">
-        <h2 class="section-title mb-2">3. Wide stellar binaries in the Milky Way</h2>
+        <h2 class="section-title mb-2">3. Wide binary stars in the Milky Way</h2>
 
         <div class="grid md:grid-cols-2 gap-5 md:gap-6 items-start mb-2">
           <figure class="research-figure order-2 md:order-2">
             <img src="images/hamilton-modak-2024-fig1.png" alt="Key timescales in the dynamical evolution of wide binaries" width="636" height="471" loading="lazy" />
-            <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Key timescales in the dynamical evolution of wide binaries (Hamilton &amp; Modak, 2024)</figcaption>
+            <figcaption class="text-muted text-xs px-3 py-2 border-t border-rule/10">Key timescales in the evolution of wide binaries (Hamilton &amp; Modak 2024)</figcaption>
           </figure>
           <div class="order-1 md:order-1 text-black leading-snug prose-tight space-y-0 justify-copy">
             <p>
-              Binary-star studies are one of the major successes of <em>Gaia</em>. In particular, ultra-wide stellar binaries (semimajor axes &gt; 1000&nbsp;AU) have reasserted themselves as key probes of the Galactic environment, of dark matter substructure, and even of our understanding of gravity itself. Wide binaries are also a theorist&rsquo;s dream: a system which in isolation is exactly solvable, and whose dynamical evolution due to (i) stochastic kicks from passing stars, molecular clouds, etc., and (ii) secular torques from the Galactic tide, can be predicted beautifully with perturbation theory. But we do not understand how these systems form, and there are various observational puzzles surrounding them that remain to be explained.
+              <em>Wide binaries</em> are pairs of stars that orbit each other at more than a thousand times the distance between the Earth and the Sun. Gaia has found enormous numbers of them. Because they are so loosely bound they are easily disturbed, which makes them sensitive probes of the Galaxy's gravity, of clumps of dark matter and even of the law of gravity itself. Wide binaries are also a theorist's dream. An isolated binary follows an orbit that we can calculate exactly, and we can predict with pen and paper how that orbit changes because of kicks from passing stars and the slow pull of the Galactic tide. Yet we still do not understand how these systems form, and several of their observed properties remain puzzling.
             </p>
           </div>
         </div>
@@ -211,21 +253,37 @@
           <div class="research-highlight">
             <h3>Superthermal eccentricities</h3>
             <p>
-              My research has focused on the highly unusual &lsquo;superthermal&rsquo; distribution of wide-binary eccentricities (meaning there is an excess of very highly eccentric binaries compared with the naive &lsquo;thermal&rsquo; expectation) discovered in <em>Gaia</em> data. With Shaunak Modak, a graduate student at Princeton, we proved analytically that neither the Galactic tide nor scattering from passing stars can be responsible for producing this distribution
-              (<a href="https://arxiv.org/abs/2202.01307" target="_blank" rel="noopener">Hamilton (2022)</a>;
-              <a href="https://arxiv.org/abs/2303.15531" target="_blank" rel="noopener">Modak &amp; Hamilton (2023)</a>;
-              <a href="https://arxiv.org/abs/2311.04352" target="_blank" rel="noopener">Hamilton &amp; Modak (2024)</a>).
-              Instead, wide binaries must be born even more eccentric on average than they are observed today. I helped to propose a formation mechanism involving star formation in the turbulent ISM that satisfies this requirement
-              (<a href="https://arxiv.org/abs/2303.16224" target="_blank" rel="noopener">Xu et al. (2023)</a>).
-              These theories also allow for several new predictions, such as the dependence of the eccentricity distribution on binary age and Galactocentric orbit, which can be tested with future data releases.
+              Wide binaries in the Gaia data have more very elongated orbits than the simplest expectation (the so-called &lsquo;thermal&rsquo; distribution of eccentricities). With Shaunak Modak, then a graduate student at Princeton, we proved analytically that neither the Galactic tide nor scattering by passing stars can produce this &lsquo;superthermal&rsquo; distribution
+              (<a href="https://arxiv.org/abs/2202.01307" target="_blank" rel="noopener">Hamilton 2022</a>;
+              <a href="https://arxiv.org/abs/2303.15531" target="_blank" rel="noopener">Modak &amp; Hamilton 2023</a>;
+              <a href="https://arxiv.org/abs/2311.04352" target="_blank" rel="noopener">Hamilton &amp; Modak 2024</a>).
+              Instead, wide binaries must be born with even more elongated orbits than we see today. With collaborators I proposed a formation mechanism that meets this requirement, in which the binaries form in the turbulent gas of the interstellar medium
+              (<a href="https://arxiv.org/abs/2303.16224" target="_blank" rel="noopener">Xu et al. 2023</a>).
+              Our theories also predicted that the eccentricities should depend on the age of a binary and on its orbit around the Galaxy, which could be tested with future data.
             </p>
           </div>
           <div class="research-highlight extra-break">
             <h3>Twin binaries</h3>
             <p>
-              But the mysteries of wide binaries keep on growing: in
+              But the mysteries of wide binaries keep on growing. In
               <a href="https://arxiv.org/abs/2205.05690" target="_blank" rel="noopener">Hwang et al. (2022)</a>
-              we showed that twin wide binaries (those where the two stars have very similar masses) are even more eccentric still, perhaps pointing to a circumbinary disk origin. However, I continue to be mystified by this finding! Why should mass ratio play <em>such</em> an important role here? Either our theoretical understanding is inadequate, or the data is somehow wrong, or perhaps both!
+              we showed that twin wide binaries (pairs of stars with very similar masses) have even more elongated orbits, which may point to their formation in a disk of gas around both stars. I continue to be mystified by this finding! Why should the ratio of the masses play <em>such</em> an important role? Either our theoretical understanding is inadequate, or the data is somehow wrong, or perhaps both!
+            </p>
+          </div>
+          <div class="research-highlight extra-break">
+            <h3>A closer look with Gaia</h3>
+            <p>
+              In
+              <a href="https://arxiv.org/abs/2611.41649" target="_blank" rel="noopener">Thulasidharan et al. (2026)</a>,
+              led by Lekshmi Thulasidharan, a postdoctoral researcher in my group, we measured the distribution of eccentricities for about 12,000 wide binaries near the Sun. We found that the distribution depends on how alike the two stars are and on how far the pair travels above and below the Galactic disk. Among pairs that stay close to the disk, near-twins have very elongated orbits and pairs of unequal stars have rounder ones. Pairs that travel far from the disk follow the thermal distribution whatever their masses. Comparing with models, we concluded that the eccentricity that a binary is born with must depend strongly on the ratio of the masses of its stars. Puzzlingly, the gradual effects of the Galaxy on the binaries seem too slow to explain the rest of the pattern, and we have not yet found an explanation that satisfies us.
+            </p>
+          </div>
+          <div class="research-highlight extra-break">
+            <h3>Planets in wide binaries</h3>
+            <p>
+              In
+              <a href="https://arxiv.org/abs/2611.15913" target="_blank" rel="noopener">Nagpal et al. (2026)</a>,
+              led by Vighnesh Nagpal (University of Chicago), we simulated giant planets orbiting stars in wide binaries for 9 billion years, including the Galactic tide and passing stars. We predict that such planets should have more elongated orbits than planets around single stars, especially in older systems and in binaries with heavier companions, and that many planets are ejected along the way. Astronomers will be able to test these predictions with future Gaia data releases.
             </p>
           </div>
         </div>
@@ -234,7 +292,7 @@
 
     <section id="kinetic" class="deco-section py-5 md:py-7">
       <div class="page-content">
-        <h2 class="section-title mb-2">4. Kinetic theory</h2>
+        <h2 class="section-title mb-2">4. Kinetic theory and plasma physics</h2>
 
         <div class="grid md:grid-cols-2 gap-5 md:gap-6 items-start mb-2">
           <figure class="research-figure order-2 md:order-2">
@@ -243,9 +301,9 @@
           </figure>
           <div class="order-1 md:order-1 prose-tight space-y-0 text-black leading-snug justify-copy">
             <p>
-              For most of the systems I work on, the predominant force is gravity. However, given the similarity between the Newtonian gravitational force and the Coulomb electrical force, many gravitational dynamics problems have analogues in plasma physics. I have co-authored a 66-page tutorial article, by invitation of the journal
+              In kinetic theory we describe systems with enormous numbers of particles statistically, rather than following each particle individually. For most of the systems that I study the main force is gravity. The gravitational force between masses and the electric force between charges both fall off as one over the distance squared, so many problems in galactic dynamics have close analogues in plasma physics (the physics of hot, electrically charged gases). At the invitation of the journal
               <a href="https://pubs.aip.org/aip/pop" target="_blank" rel="noopener">Physics of Plasmas</a>,
-              explaining the links between these two subjects
+              Jean-Baptiste Fouvry and I wrote a 66-page tutorial that explains the links between the two subjects
               (<a href="https://arxiv.org/abs/2402.13322" target="_blank" rel="noopener">Hamilton &amp; Fouvry 2024</a>).
             </p>
           </div>
@@ -255,20 +313,22 @@
           <div class="research-highlight">
             <h3>Borrowing from plasma physics</h3>
             <p>
-              Furthermore, I have made a habit of stealing plasma results and applying them to stellar-dynamical problems: for example, I provided the simplest derivation of the Balescu-Lenard collision operator for stellar systems
-              (<a href="https://arxiv.org/abs/2007.07291" target="_blank" rel="noopener">Hamilton 2021</a>),
-              extended it to systems with weakly damped modes
-              (<a href="https://arxiv.org/abs/2011.14812" target="_blank" rel="noopener">Hamilton &amp; Heinemann 2020</a>,
-              <a href="https://arxiv.org/abs/2304.07275" target="_blank" rel="noopener">Hamilton &amp; Heinemann 2023</a>),
-              and applied it to globular clusters (<a href="https://arxiv.org/abs/1803.11091" target="_blank" rel="noopener">Hamilton et al. (2018)</a> and <a href="https://arxiv.org/abs/2103.10165" target="_blank" rel="noopener">Fouvry et al. (2021)</a>).
+              I have made a habit of stealing results from plasma physics and applying them to stars. For example, I provided the simplest derivation of the Balescu&ndash;Lenard equation, the equation that governs how a system of stars slowly evolves through very many weak encounters, including the collective response of the whole system
+              (<a href="https://arxiv.org/abs/2007.07291" target="_blank" rel="noopener">Hamilton 2021</a>).
+              With Tobias Heinemann I extended the equation to systems with weakly damped waves
+              (<a href="https://arxiv.org/abs/2011.14812" target="_blank" rel="noopener">Hamilton &amp; Heinemann 2020</a>;
+              <a href="https://arxiv.org/abs/2304.07275" target="_blank" rel="noopener">2023</a>),
+              and with collaborators I applied it to globular clusters
+              (<a href="https://arxiv.org/abs/1803.11091" target="_blank" rel="noopener">Hamilton et al. 2018</a>;
+              <a href="https://arxiv.org/abs/2103.10165" target="_blank" rel="noopener">Fouvry et al. 2021</a>).
             </p>
           </div>
           <div class="research-highlight extra-break">
-            <h3>Evolution of binaries under stochastic perturbations</h3>
+            <h3>Binaries under random forces</h3>
             <p>
               In
               <a href="https://arxiv.org/abs/2607.12011" target="_blank" rel="noopener">Caputo, Tomaselli &amp; Hamilton (2026)</a>
-              we built a unified Fokker&ndash;Planck description of how Keplerian binaries evolve under random environmental forcing. Given the statistics of the noise, the method yields the drift and diffusion coefficients for any choice of orbital coordinates. We worked in three asymptotic regimes &mdash;slowly varying tidal forces, rapidly fluctuating tidal forces, and impulsive flyby encounters&mdash;and calculated the corresponding evolution timescales and steady-state eccentricity distributions in each. We showed how this machinery can be applied to binaries stirred by dark matter substructure, ultralight dark matter, and the ISM.
+              we developed a general description of how the orbit of a binary evolves when its environment pushes it around at random. We worked out the evolution in three cases (slowly varying tides, rapidly fluctuating tides and sudden flybys), and in each case we calculated how quickly binaries evolve and which eccentricities they settle into. We then applied our results to binaries disturbed by clumps of dark matter, by ultralight dark matter and by the interstellar medium.
             </p>
           </div>
         </div>
