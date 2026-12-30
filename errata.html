@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Known errors in published papers by Chris Hamilton." />
+  <title>Errata — Chris Hamilton</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-paper text-black font-serif subpixel-antialiased min-h-screen flex flex-col">
+  <div class="site-frame flex-1">
+  <header class="deco-header bg-paper backdrop-blur-sm">
+    <nav class="page-content py-3 flex items-center justify-between" aria-label="Main navigation">
+      <a href="index.html" class="site-title">Chris Hamilton</a>
+      <ul class="hidden md:flex items-center gap-6 deco-nav text-muted">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="research.html" class="nav-link">Research</a></li>
+        <li><a href="people.html" class="nav-link">People</a></li>
+        <li><a href="publications.html" class="nav-link">Publications</a></li>
+        <li><a href="teaching.html" class="nav-link">Teaching</a></li>
+      </ul>
+      <button id="menu-btn" type="button" class="md:hidden text-accent-pale p-2" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-rule bg-surface px-6 py-2 page-content">
+      <ul class="deco-nav text-sm tracking-wide space-y-2 text-center text-muted">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="publications.html" >Publications</a></li>
+        <li><a href="teaching.html" >Teaching</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="page-content py-5 md:py-7 border-b border-rule/10">
+      <h1 class="page-title deco-heading mb-2">Errata</h1>
+      <p class="text-black max-w-3xl">
+        Below are the errors that I know of in my first-author journal papers. If you find another error, please let me know. Back to
+        <a href="publications.html">Publications</a>.
+      </p>
+    </section>
+
+    <section class="py-5 md:py-7">
+      <div class="page-content">
+        <div class="research-highlight" id="hamilton-fouvry-2024">
+          <h3>Hamilton &amp; Fouvry (2024), &ldquo;Kinetic theory of stellar systems: a tutorial&rdquo; <span class="whitespace-nowrap">(<a href="https://arxiv.org/abs/2402.13322" target="_blank" rel="noopener">arXiv</a>)</span></h3>
+          <p>
+            Section VII B repeats the derivation in Hamilton (2021), and is wrong for the reason given <a href="#hamilton-2021">below</a>. The Balescu&ndash;Lenard equation (125) and the rest of the paper are not affected.
+          </p>
+        </div>
+        <div class="research-highlight extra-break" id="hamilton-rafikov-2024">
+          <h3>Hamilton &amp; Rafikov (2024), &ldquo;Relativistic phase space diffusion of compact object binaries in stellar clusters and hierarchical triples&rdquo; <span class="whitespace-nowrap">(<a href="https://arxiv.org/abs/2306.03703" target="_blank" rel="noopener">arXiv</a>)</span></h3>
+          <p>
+            We said that <em>j<sub>z</sub></em> is only slightly affected by relativistic phase space diffusion, and usually does not jump at eccentricity peaks. In fact jumps in <em>j<sub>z</sub></em> are inevitable, and they matter for the long-term evolution because <em>j<sub>z</sub></em> sets the maximum eccentricity. See <a href="https://arxiv.org/abs/2606.19456" target="_blank" rel="noopener">Klein &amp; Hamilton (2026)</a>.
+          </p>
+        </div>
+        <div class="research-highlight extra-break" id="hamilton-2021">
+          <h3>Hamilton (2021), &ldquo;A simple, heuristic derivation of the Balescu&ndash;Lenard kinetic equation for stellar systems&rdquo; <span class="whitespace-nowrap">(<a href="https://arxiv.org/abs/2007.07291" target="_blank" rel="noopener">arXiv</a>)</span></h3>
+          <p>
+            The final result, equation (11), is correct, but the derivation of it only works if collective effects are ignored. The problem is footnote 7, which claims that swapping the test and field stars simply complex-conjugates the dressed potential &psi;<sup>d</sup>. This is true for bare interactions but not for dressed ones, because a star&rsquo;s wake lags behind it. Hence the two stars do not share a single Hamiltonian (1). If one calculates the matrix B from the kicks that they really give each other, the wakes are counted twice and the friction comes out wrong.
+          </p>
+          <p>
+            To fix the derivation, keep the diffusion term (the matrix A) but calculate the friction from energy conservation. The field stars absorb energy from the test star&rsquo;s dressed potential, at a rate that can be calculated in the same way as A, and this energy must come from the test star. This gives equation (11). It also removes the need for the time-reversal assumption in Section 3.2, which was not correct as stated (time reversal changes the sign of <em>L<sub>z</sub></em>) and which unnecessarily excluded rotating galaxies.
+          </p>
+        </div>
+        <div class="research-highlight extra-break" id="hamilton-2018">
+          <h3>Hamilton, Fouvry, Binney &amp; Pichon (2018), &ldquo;Revisiting relaxation in globular clusters&rdquo; <span class="whitespace-nowrap">(<a href="https://arxiv.org/abs/1803.11091" target="_blank" rel="noopener">arXiv</a>)</span></h3>
+          <p>
+            The numerical Balescu&ndash;Lenard fluxes in Sections 5&ndash;6 are wrong, and so is the conclusion that self-gravity strongly enhances relaxation. The formalism in Sections 1&ndash;4 is correct. There were two problems, both explained in Section 4.3 of <a href="https://arxiv.org/abs/2103.10165" target="_blank" rel="noopener">Fouvry et al. (2021)</a>:
+          </p>
+          <p>
+            (i) For the isotropic model, the code used arcsin(<em>Q</em>) instead of arcsin(&radic;<em>Q</em>) in the distribution function. (Equation 61 is printed correctly.) This added spurious weakly bound stars, and produced the large dark blue region in the right-hand panel of Figure 12.
+          </p>
+          <p>
+            (ii) The fluxes of all models were not converged. The truncations &ell; &le; 2, |<em>n</em><sub>1</sub>| &le; 2 and 10 radial basis functions were all too severe.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="deco-footer py-2 text-sm text-muted">
+    <div class="page-content py-4 flex justify-between">
+      <span>© 2026 Chris Hamilton</span>
+      <a href="index.html" class="nav-link">Home</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  </div>
+</body>
+</html>

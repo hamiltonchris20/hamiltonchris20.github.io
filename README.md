@@ -10,6 +10,7 @@ A multi-page static site for Chris Hamilton
 | `research.html` | Research themes and recent work |
 | `people.html` | People at Princeton and the Institute for Advanced Study |
 | `publications.html` | Full bibliography with arXiv & ADS links |
+| `errata.html` | Known errors in first-author journal papers (linked from Publications) |
 | `teaching.html` | Courses, lecture notes, summer school |
 | `css/styles.css` | Typography and layout |
 | `js/tailwind-config.js` | Tailwind color & font tokens |
